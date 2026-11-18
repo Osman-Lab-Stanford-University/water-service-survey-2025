@@ -30,7 +30,7 @@ Osman Lab, Stanford University, California, United States.
 
 **Local partners**
 
-We thank our local partners, Dr. B. S. Murugan, Dr. Saravanan M., Dr. J. Premalatha, Dr. N. Surumbarkuzhali, Dr. T. K. Kannan, Dr. Sitheswaran Nainamalai and Dr. B. Sanjay Gandhi, for their local field support and assistance with survey logistics.
+We thank our local partners, Dr. B. S. Murugan, Dr. Saravanan M., Dr. V. Kalaiselvi, Dr. N. Surumbarkuzhali, Dr. T. K. Kannan, Dr. Sitheswaran Nainamalai and Dr. B. Sanjay Gandhi, for their local field support and assistance with survey logistics.
 
 The research team also acknowledges the Stanford King Center on Global Development for supporting the fieldwork and thanks all survey participants for contributing their experiences.
 
