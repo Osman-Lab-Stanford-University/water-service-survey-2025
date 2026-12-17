@@ -124,7 +124,7 @@ The questionnaire supports several related investigations of household water-ser
 
 **Water Service Quality Score and predictive modeling**
 
-The manuscript, *Operational Service Conditions are the primary predictors of Household Water Service Quality Across Heterogeneous Provision Systems*, develops and evaluates the WSQS and investigates the predictive information contained in reported service conditions, household context and stated priorities.
+The article *Measuring and predicting household water service quality across heterogeneous provision systems* (*npj Clean Water*, in press) develops and evaluates the WSQS and investigates the predictive information contained in reported service conditions, household context and stated priorities.
 
 **Standardized comparisons across provision arrangements**
 
@@ -146,33 +146,35 @@ The English and Tamil documents are professionally formatted research reference 
 
 The reference editions preserve the substantive questionnaire structure, question identifiers and intended response ordering. Historical consent text is excluded, while blank administrative questions are retained.
 
+The English and Tamil reference editions correct the wording of the affordability-priority question (Q2.9). The [provenance notes](documentation/PROVENANCE.md#q29-affordability-priority) show the original Qualtrics wording and the corrected wording in both languages.
+
 Minor editorial presentation adjustments and source-to-reference code mappings are documented in [`documentation/PROVENANCE.md`](documentation/PROVENANCE.md) and [`documentation/response_code_crosswalk.csv`](documentation/response_code_crosswalk.csv).
 
 The reference editions are not substitutes for the original programmed Qualtrics instrument. Preparation of these documents does not modify historical survey responses, analytical datasets or previously reported results.
 
 ## 10. Citation and reuse
 
-Researchers using, reproducing or adapting this questionnaire, in whole or in part, **should cite the original study preprint**:
+Researchers who use or adapt this questionnaire should cite the associated study and identify the questionnaire version used.
 
 **Recommended citation**
 
-Mohanavelu, A. & Osman, K. K. (2026). *Operational Service Conditions are the primary predictors of Household Water Service Quality Across Heterogeneous Provision Systems*. Research Square [Preprint]. https://doi.org/10.21203/rs.3.rs-10888037/v1
+Mohanavelu, A. & Osman, K. K. (in press). Measuring and predicting household water service quality across heterogeneous provision systems. *npj Clean Water*.
 
-The English and Tamil research reference questionnaires are maintained by the Osman Lab at Stanford University in this GitHub repository. Researchers should identify the release version (for example, `v1.0.0`) and, where reproducibility requires, the commit identifier associated with the files they used.
+The English and Tamil research reference questionnaires are maintained by the Osman Lab at Stanford University in this GitHub repository. Researchers should identify the release version (for example, `v1.0.1`) and, where reproducibility requires, the commit identifier associated with the files they used.
 
 When reusing or adapting this questionnaire, researchers should:
 
-- Cite the research preprint and acknowledge the original investigators.
+- Cite the associated study and acknowledge the original investigators.
 - Identify the language version and survey questions used.
 - Document substantive modifications to question wording, response options, translation or administration procedures.
 - Assess the applicability and measurement properties of the survey in their own research setting.
 - Comply with the Creative Commons Attribution 4.0 International (CC BY 4.0) license, including attribution and indication of any modifications.
 
-The preprint provides scientific context for the survey's development and application. The GitHub repository provides the reference instruments and their version-specific documentation.
+The article provides scientific context for the survey's development and application. The GitHub repository provides the reference instruments and their version-specific documentation.
 
 When adopting WSQS scoring procedures, analytical methods or empirical results, researchers should also consult and cite the relevant research publication or accompanying toolkit.
 
-Upon publication of the associated peer-reviewed article, the preferred scholarly citation may be updated accordingly. Citation metadata is provided in `CITATION.cff`.
+Citation metadata is available in [`CITATION.cff`](CITATION.cff).
 
 ## 11. Availability and documentation
 
@@ -195,6 +197,6 @@ Except where expressly indicated otherwise, the questionnaire reference editions
 
 CC BY 4.0 allows sharing and adaptation, including translation and commercial reuse, provided users give appropriate credit, link to the license and indicate whether changes were made. A suitable credit is:
 
-> Based on the *Household Water Service Survey (2025)* by Aadhityaa Mohanavelu and Khalid K. Osman, Osman Lab, Stanford University, version v1.0.0, licensed under CC BY 4.0. Associated research preprint: https://doi.org/10.21203/rs.3.rs-10888037/v1. Changes, if any, are described by the adapting authors.
+> Based on the *Household Water Service Survey (2025)* by Aadhityaa Mohanavelu and Khalid K. Osman, Osman Lab, Stanford University, version v1.0.1, licensed under CC BY 4.0. Associated study by Mohanavelu and Osman (in press, *npj Clean Water*). Changes, if any, are described by the adapting authors.
 
-The separate research preprint and third-party platform materials are **not** relicensed by this repository. CC BY 4.0 also does not grant trademark rights or authorize use of Stanford or partner-institution names or marks in ways implying endorsement. The license does not replace ethics review or permission for human-subject research.
+The journal article, the earlier preprint and third-party platform materials are **not** relicensed by this repository. CC BY 4.0 also does not grant trademark rights or authorize use of Stanford or partner-institution names or marks in ways implying endorsement. The license does not replace ethics review or permission for human-subject research.

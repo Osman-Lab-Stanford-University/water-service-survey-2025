@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use or adapt the questionnaire, cite the original research preprint and identify the questionnaire release."
+message: "If you use or adapt the questionnaire, cite the associated article in npj Clean Water and identify the questionnaire release."
 title: "Household Water Service Survey (2025): English and Tamil Research Reference Questionnaires"
 type: dataset
 authors:
@@ -9,7 +9,7 @@ authors:
   - given-names: "Khalid K."
     family-names: "Osman"
     affiliation: "Stanford University"
-version: "1.0.0"
+version: "1.0.1"
 license: "CC-BY-4.0"
 keywords:
   - "household water service"
@@ -24,8 +24,6 @@ preferred-citation:
       family-names: "Mohanavelu"
     - given-names: "Khalid K."
       family-names: "Osman"
-  title: "Operational Service Conditions are the primary predictors of Household Water Service Quality Across Heterogeneous Provision Systems"
-  journal: "Research Square (preprint)"
-  year: 2026
-  doi: "10.21203/rs.3.rs-10888037/v1"
-  url: "https://doi.org/10.21203/rs.3.rs-10888037/v1"
+  title: "Measuring and predicting household water service quality across heterogeneous provision systems"
+  journal: "npj Clean Water"
+  status: in-press

@@ -4,7 +4,7 @@ This repository contains formatted **research reference editions** of the 2025 H
 
 ## Source and presentation
 
-The English questionnaire was reconstructed from a 2025 English Word export associated with Karur. Tamil reference material was checked against Tamil Word exports associated with Salem and Namakkal. Those two Tamil exports have the same substantive numbered questionnaire structure. The question identifiers and response-choice ordering have been retained. Each edition has 106 numbered questions in 15 thematic sections plus the administrative information section.
+The English and Tamil reference editions were prepared from Word exports of the 2025 Qualtrics survey. The question identifiers and response-choice ordering have been retained. Each edition has 106 numbered questions in 15 thematic sections plus the administrative information section.
 
 The source Word exports contain irregular page structure. Pagination, fonts, headings, line spacing and repeated categorical-rating displays were therefore redesigned for compact, readable reference documents. For Q1.2, the six original percentage sliders are represented as a noninteractive 0–100% table with the original 5-point tick increments identified. These PDFs and DOCX files are **not functional electronic survey forms**.
 
@@ -15,6 +15,30 @@ The original exports refer to a water-can illustration after Q1.6. The graphic w
 ## Bilingual presentation and coding
 
 The English and Tamil instruments were intended to retain comparable concepts and response ordering rather than strictly literal translations. The translation was reviewed by Tamil-language readers and the study team. Formal measurement equivalence was not established by this documentation alone.
+
+### Q2.9 Affordability priority
+
+In both English and Tamil, the affordability-priority question (Q2.9) in Qualtrics repeated the wording of the water-source question (Q1.7). Although Q2.9 also referred to the questions discussed in the affordability section, respondents may have interpreted it as asking about water source.
+
+Version 1.0.1 replaces “the water source” with “affordability” and “நீர் ஆதாரம்” with “மலிவுத்தன்மை” in the reference questionnaires and question dictionary. The 0–10 response scale, response codes and recorded responses are unchanged.
+
+**English · Original Qualtrics export**
+
+> Q 2.9 On a scale from 0 to 10, how would you rate the water source and questions discussed in this section in terms of their impact on your overall water service quality and experience?
+
+**English · Corrected reference edition**
+
+> Q 2.9 On a scale from 0 to 10, how would you rate affordability and questions discussed in this section in terms of their impact on your overall water service quality and experience?
+
+**Tamil · Original Qualtrics export**
+
+> Q 2.9 0 முதல் 10 வரையிலான அளவுகோலில், இந்தப் பகுதியில் விவாதிக்கப்பட்ட நீர் ஆதாரம் மற்றும் கேள்விகளை உங்கள் ஒட்டுமொத்த நீர் சேவை தரம் மற்றும் அனுபவத்தில் அவற்றின் தாக்கத்தின் அடிப்படையில் எவ்வாறு மதிப்பிடுவீர்கள்?
+
+**Tamil · Corrected reference edition**
+
+> Q 2.9 0 முதல் 10 வரையிலான அளவுகோலில், இந்தப் பகுதியில் விவாதிக்கப்பட்ட மலிவுத்தன்மை மற்றும் கேள்விகளை உங்கள் ஒட்டுமொத்த நீர் சேவை தரம் மற்றும் அனுபவத்தில் அவற்றின் தாக்கத்தின் அடிப்படையில் எவ்வாறு மதிப்பிடுவீர்கள்?
+
+### Other reference notes
 
 In the **Tamil reference edition**, the fourth response to Q7.3 is displayed as `அரிதாகவே தெளிவாக இருக்கும் (4)` to convey the intended English category "Rarely clear (4)." The supplied Tamil Word exports contain a negation in that response label. The correction is in the published reference wording only and does not establish exactly what every participant saw during field administration. No response code or historical observation has been changed by the correction.
 
@@ -34,10 +58,14 @@ The associated research publications and reproducibility materials describe qual
 
 The original programmed Qualtrics QSF and deployed versions would be needed to verify full conditional branching, all instrument version histories and exactly what individual respondents saw. Apart from the documented certificate conditional prompt, branching cannot be comprehensively verified from these Word exports alone.
 
-For citation when reproducing, using or adapting questions, use the associated Research Square study preprint: https://doi.org/10.21203/rs.3.rs-10888037/v1 and identify the GitHub reference release. The repository's original questionnaire reference editions and supporting documentation are distributed under the Creative Commons Attribution 4.0 International License (CC BY 4.0), as indicated in the root `LICENSE` file. This does not grant rights in third-party material or in the separately hosted research preprint.
+When using or adapting the questionnaire, identify the reference edition and cite the associated study.
+
+Mohanavelu, A. & Osman, K. K. (in press). Measuring and predicting household water service quality across heterogeneous provision systems. *npj Clean Water*.
+
+The repository's original questionnaire reference editions and supporting documentation are distributed under the Creative Commons Attribution 4.0 International License (CC BY 4.0), as indicated in the root `LICENSE` file. This does not grant rights in third-party material or in the journal article or its preprint.
 
 ### Source-file checksums (retained sources, not redistributed)
 
-- `Final_MKCE_-_Stanford_Universitys_Water_Service_Survey_-_Copy (5).docx`  SHA-256 `af05fe7ab50dd91e541555588b7909a4932a72c16b7749b76dbe3df5238096a0`
-- `Complete_GAC_-____.docx`  SHA-256 `a3ddfdd7bd0fd8d901606084bd16da55a1c58f5a8a0e76e84d805b6a40cc2517`
-- `Tamil_Gnanamani_-____.docx`  SHA-256 `bad429cf677e85d0809a018cec2069008bfdf0415a2f3c5486f35bd6de6a5776`
+- SHA-256 `af05fe7ab50dd91e541555588b7909a4932a72c16b7749b76dbe3df5238096a0`
+- SHA-256 `a3ddfdd7bd0fd8d901606084bd16da55a1c58f5a8a0e76e84d805b6a40cc2517`
+- SHA-256 `bad429cf677e85d0809a018cec2069008bfdf0415a2f3c5486f35bd6de6a5776`
